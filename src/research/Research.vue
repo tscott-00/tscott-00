@@ -16,6 +16,18 @@
         <li class="p-4 pb-2 text-xs opacity-60 tracking-wide">Publications</li>
         <li class="list-row"><div>
           <div class="font-semibold">
+            The Danger of Double Precision: Working Precision as a Hidden Constraint in Gaussian Process Maximum Likelihood
+          </div>
+          <div class="italic text-xs pl-2">
+            <span class="text-secondary">Thomas A. Scott</span>
+          </div>
+          <div class="text-xs pl-2">
+            2026
+            <a href="https://arxiv.org/abs/2611.33647" target="_blank" rel="noopener noreferrer" class="font-bold text-primary hover:underline">[Preprint]</a>
+          </div>
+        </div></li>
+        <li class="list-row"><div>
+          <div class="font-semibold">
             Uncertainty-Aware Model-Constrained Neural Digital Twins for Real-Time Forecast, Calibration, and Control of Aeroelastic Airfoils
           </div>
           <div class="italic text-xs pl-2">
